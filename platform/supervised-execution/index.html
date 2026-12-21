@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supervised execution — Operator (Product Concept)</title>
+  <meta name="description" content="A product direction for moving a task only as far as a person allows. Not a live feature." />
+  <meta property="og:title" content="Supervised execution — Operator (Product Concept)" />
+  <meta property="og:description" content="A product direction for moving a task only as far as a person allows. Not a live feature." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Operator" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Supervised execution — Operator (Product Concept)" />
+  <meta name="twitter:description" content="A product direction for moving a task only as far as a person allows. Not a live feature." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <div class="global-notice">
+    <div class="container global-notice-inner">
+      <div style="display:flex;align-items:center;gap:0.625rem;">
+        <span class="dot dot-terracotta" aria-hidden="true"></span>
+        <span class="font-mono" style="text-transform:uppercase;letter-spacing:0.08em;font-size:11px;font-weight:500;color:#fff;">
+          PRODUCT CONCEPT — NOT A LIVE APPLICATION
+        </span>
+      </div>
+      <p style="color:rgba(250,247,242,0.75);">
+        Written product direction only. No feature is available, in beta, or shipping.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <div class="brand-group">
+        <a href="/" class="brand-link" aria-label="Operator home">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect width="32" height="32" rx="8" fill="#16110D"/>
+  <circle cx="9" cy="16" r="2.75" fill="#FAF7F2"/>
+  <path d="M12 16H16.5" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="16.5" y="10.5" width="3.5" height="11" rx="1.75" fill="#A85124"/>
+  <path d="M20 16H23.25" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="25" cy="16" r="2" stroke="#FAF7F2" stroke-width="1.6"/>
+</svg>
+          <span class="brand-wordmark">Operator</span>
+        </a>
+        <span class="concept-pill-sm">PRODUCT CONCEPT</span>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <div class="dropdown" data-dropdown>
+          <button
+            type="button"
+            data-dropdown-trigger
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="nav-link is-active"
+          >
+            <span>Platform</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" data-dropdown-chevron aria-hidden="true">
+              <path d="M4.5 6.5L8 10L11.5 6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div data-dropdown-menu class="dropdown-menu hidden">
+            <div class="flex-between" style="padding:0.375rem 0.75rem;margin-bottom:0.25rem;border-bottom:1px solid var(--surface-border);">
+              <span class="font-mono text-subtle" style="font-size:10px;text-transform:uppercase;letter-spacing:0.06em;">Concept areas</span>
+              <span class="font-mono text-terracotta" style="font-size:10px;">Not live</span>
+            </div>
+            <a href="/platform/" class="dropdown-item ">
+              <div class="text-sm font-medium">Platform overview</div>
+              <div class="text-xs text-muted mt-1">Six areas of one supervised-work concept.</div>
+            </a>
+            <a href="/platform/workforce-design/" class="dropdown-item ">
+                <div class="text-sm font-medium">Workforce design</div>
+                <div class="text-xs text-muted mt-1">Who would be responsible for each kind of work.</div>
+              </a><a href="/platform/workflow-building/" class="dropdown-item ">
+                <div class="text-sm font-medium">Workflow building</div>
+                <div class="text-xs text-muted mt-1">Stages and the order a task would move.</div>
+              </a><a href="/platform/supervised-execution/" class="dropdown-item is-active">
+                <div class="text-sm font-medium">Supervised execution</div>
+                <div class="text-xs text-muted mt-1">Moving a task only as far as a person allows.</div>
+              </a><a href="/platform/business-memory/" class="dropdown-item ">
+                <div class="text-sm font-medium">Business memory</div>
+                <div class="text-xs text-muted mt-1">Keeping prior decisions and source notes with the workflow.</div>
+              </a><a href="/platform/approvals-and-human-gates/" class="dropdown-item ">
+                <div class="text-sm font-medium">Approvals and human gates</div>
+                <div class="text-xs text-muted mt-1">The points where a person approves, pauses or rejects.</div>
+              </a><a href="/platform/measurement/" class="dropdown-item ">
+                <div class="text-sm font-medium">Measurement</div>
+                <div class="text-xs text-muted mt-1">Describing how stage, actor and outcome would be counted.</div>
+              </a>
+          </div>
+        </div>
+
+        <a href="/use-cases/" class="nav-link " >Use cases</a>
+        <a href="/how-it-is-meant-to-work/" class="nav-link " >How it is meant to work</a>
+        <a href="/walkthrough/" class="nav-link " >Walkthrough</a>
+        <a href="/insights/" class="nav-link " >Insights</a>
+        <a href="/about/" class="nav-link " >About</a>
+        <a href="/faqs/" class="nav-link " >FAQs</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:0.625rem;flex-shrink:0;">
+        <a href="/contact/" class="btn-primary btn-primary-sm">Discuss a workflow</a>
+        <button id="mobile-menu-toggle" type="button" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+          <svg id="menu-icon-open" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M3.5 6H16.5M3.5 10H16.5M3.5 14H16.5" stroke-linecap="round"/>
+          </svg>
+          <svg id="menu-icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" class="hidden" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-drawer hidden">
+      <div class="space-y-2">
+        <a href="/platform/" class="block p-4" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Platform overview</a>
+        <div style="padding-left:1rem;border-left:1px solid var(--surface-border);margin-left:0.75rem;">
+          <a href="/platform/workforce-design/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Workforce design</a><a href="/platform/workflow-building/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Workflow building</a><a href="/platform/supervised-execution/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Supervised execution</a><a href="/platform/business-memory/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Business memory</a><a href="/platform/approvals-and-human-gates/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Approvals and human gates</a><a href="/platform/measurement/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Measurement</a>
+        </div>
+        <a href="/use-cases/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Use cases</a>
+        <a href="/how-it-is-meant-to-work/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">How it is meant to work</a>
+        <a href="/walkthrough/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Walkthrough</a>
+        <a href="/insights/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Insights</a>
+        <a href="/about/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">About</a>
+        <a href="/faqs/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">FAQs</a>
+        <div style="padding-top:0.75rem;border-top:1px solid var(--surface-border);">
+          <a href="/contact/" class="btn-primary" style="width:100%;">Discuss a workflow</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" style="flex:1;">
+    
+  <section class="bg-architectural-grid section-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="mb-6">
+    <ol style="display:flex;flex-wrap:wrap;align-items:center;gap:0.375rem;font-size:0.75rem;" class="font-mono text-muted">
+      
+        <li style="display:inline-flex;align-items:center;gap:0.375rem;">
+          
+          <a href="/" class="hover-terracotta">Home</a>
+        </li>
+        <li style="display:inline-flex;align-items:center;gap:0.375rem;">
+          <span class="text-subtle" aria-hidden="true">/</span>
+          <a href="/platform/" class="hover-terracotta">Platform</a>
+        </li>
+        <li style="display:inline-flex;align-items:center;gap:0.375rem;">
+          <span class="text-subtle" aria-hidden="true">/</span>
+          <span style="color:var(--ink);font-weight:500;" aria-current="page">Supervised execution</span>
+        </li>
+    </ol>
+  </nav>
+      <div class="grid-12" style="align-items:start;">
+        <div class="col-7 space-y-4">
+          <div class="concept-badge">
+    <span class="dot dot-terracotta" aria-hidden="true"></span>
+    <span>PRODUCT DIRECTION — NOT A LIVE FEATURE</span>
+  </div>
+          <h1 class="h1-page">Supervised execution</h1>
+          <p class="lead" style="max-width:40rem;">A product direction for moving a task only as far as a person allows.</p>
+          
+        </div>
+        <div class="col-5">
+          <div class="card p-5">
+            <div class="flex-between mb-3">
+              <span class="font-mono text-subtle" style="font-size:11px;text-transform:uppercase;letter-spacing:0.06em;">Concept diagram</span>
+              <span class="concept-badge" style="font-size:10px;">Not a live feature</span>
+            </div>
+            
+      <div class="card-canvas p-4" aria-hidden="true">
+        <div class="flex-between font-mono text-subtle mb-2" style="font-size:10px;text-transform:uppercase;">
+          <span>Preparation</span><span>Business action</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.5rem;font-size:12px;">
+          <div class="card" style="flex:1;padding:0.375rem 0.625rem;box-shadow:none;color:var(--ink-muted);">Prepared task</div>
+          <div style="padding:0.25rem 0.5rem;border-radius:0.375rem;background:var(--espresso-950);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:10px;">GATE</div>
+          <div class="card" style="flex:1;padding:0.375rem 0.625rem;box-shadow:none;border-style:dashed;color:var(--ink-muted);">Permitted action</div>
+        </div>
+      </div>
+            <p class="text-xs text-muted mt-3">
+              Conceptual illustration of the supervised execution direction. No software is running behind this diagram.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container space-y-10">
+      <div class="grid-2">
+        <div class="card-canvas p-6">
+          <p class="font-mono text-xs text-subtle mb-2" style="text-transform:uppercase;letter-spacing:0.06em;">Who it is for</p>
+          <p class="text-base" style="line-height:1.65;">Teams that want preparation and execution separated by a named human decision.</p>
+        </div>
+        <div class="card-canvas p-6">
+          <p class="font-mono text-xs text-subtle mb-2" style="text-transform:uppercase;letter-spacing:0.06em;">The job to be done</p>
+          <p class="text-base" style="line-height:1.65;">A prepared task is not permission to act. The concept keeps the business action behind a human gate.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card p-6">
+          <div style="display:flex;align-items:center;gap:0.5rem;" class="mb-4">
+            <span class="dot dot-teal"></span>
+            <h2 class="h3-card">Included in the concept</h2>
+          </div>
+          <ul class="space-y-3 text-sm text-muted">
+            <li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--teal);margin-top:0.15rem;">+</span>
+                  <span>A description of the stages before a decision.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--teal);margin-top:0.15rem;">+</span>
+                  <span>The named human decision point.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--teal);margin-top:0.15rem;">+</span>
+                  <span>Approve, pause and reject outcomes.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--teal);margin-top:0.15rem;">+</span>
+                  <span>A description of what happens after each outcome.</span>
+                </li>
+          </ul>
+        </div>
+
+        <div class="panel-dark p-6">
+          <div style="display:flex;align-items:center;gap:0.5rem;" class="mb-4">
+            <span class="dot dot-terracotta"></span>
+            <h2 class="h3-card" style="color:#fff;">Not included</h2>
+          </div>
+          <ul class="space-y-3 text-sm" style="color:rgba(250,247,242,0.82);">
+            <li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--terracotta-border);margin-top:0.15rem;">×</span>
+                  <span>A live execution engine.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--terracotta-border);margin-top:0.15rem;">×</span>
+                  <span>Autonomous business actions.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--terracotta-border);margin-top:0.15rem;">×</span>
+                  <span>An application that sends messages or changes company records.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs" style="color:var(--terracotta-border);margin-top:0.15rem;">×</span>
+                  <span>An available product integration.</span>
+                </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card-canvas p-6">
+          <p class="font-mono text-xs text-subtle mb-2" style="text-transform:uppercase;letter-spacing:0.06em;">Described deliverables</p>
+          <p class="text-xs text-muted mb-4">Written outputs described by the concept, not files generated by live software.</p>
+          <ul class="space-y-2 text-sm">
+            <li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">—</span>
+                  <span>Supervised path description.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">—</span>
+                  <span>Decision-state notes.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">—</span>
+                  <span>Stop and continuation rules.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">—</span>
+                  <span>Human responsibility map.</span>
+                </li>
+          </ul>
+        </div>
+
+        <div class="card-canvas p-6">
+          <p class="font-mono text-xs text-subtle mb-2" style="text-transform:uppercase;letter-spacing:0.06em;">What a team would need to supply</p>
+          <p class="text-xs text-muted mb-4">Context a team would bring when sketching this workflow.</p>
+          <ul class="space-y-2 text-sm">
+            <li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">•</span>
+                  <span>The repeated task.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">•</span>
+                  <span>The action that must not proceed without approval.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">•</span>
+                  <span>The people who can approve, pause or reject.</span>
+                </li><li style="display:flex;align-items:flex-start;gap:0.625rem;">
+                  <span class="font-mono text-xs text-subtle">•</span>
+                  <span>Exceptions that require stopping.</span>
+                </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card-canvas p-8">
+        <h2 class="h2-section mb-6">How the concept is meant to work</h2>
+        <div class="grid-4">
+          <div class="card p-4" style="box-shadow:none;">
+                <span class="font-mono text-xs text-terracotta font-medium">01</span>
+                <p class="text-sm mt-2" style="line-height:1.6;">Prepare the task.</p>
+              </div><div class="card p-4" style="box-shadow:none;">
+                <span class="font-mono text-xs text-terracotta font-medium">02</span>
+                <p class="text-sm mt-2" style="line-height:1.6;">Present it at a human gate.</p>
+              </div><div class="card p-4" style="box-shadow:none;">
+                <span class="font-mono text-xs text-terracotta font-medium">03</span>
+                <p class="text-sm mt-2" style="line-height:1.6;">Wait for a human decision.</p>
+              </div><div class="card p-4" style="box-shadow:none;">
+                <span class="font-mono text-xs text-terracotta font-medium">04</span>
+                <p class="text-sm mt-2" style="line-height:1.6;">Describe the permitted next stage.</p>
+              </div>
+        </div>
+      </div>
+
+      <div class="bg-terracotta-soft p-8" style="border-radius:1rem;">
+        <p class="font-mono text-xs text-terracotta mb-2" style="text-transform:uppercase;letter-spacing:0.06em;">How clarity would be judged</p>
+        <p class="text-base" style="max-width:48rem;line-height:1.65;">The direction is clear when preparation cannot be confused with permission to perform a business action.</p>
+      </div>
+
+      <div class="space-y-4">
+              <h2 class="h2-section">Questions about supervised execution</h2>
+              <div class="grid-2">
+                <div class="card-canvas p-6">
+                      <h3 class="h3-card">Will Operator carry out work on its own?</h3>
+                      <p class="text-sm text-muted mt-2" style="line-height:1.65;">No. The concept does not include autonomous execution. A person can pause or reject the task at a human gate. Nothing on this site runs a task.</p>
+                    </div>
+              </div>
+            </div>
+
+      <div style="padding-top:1.5rem;border-top:1px solid var(--surface-border);">
+        <div class="flex-between mb-6">
+          <h2 class="h3-card">Related platform areas</h2>
+          <a href="/platform/" class="text-sm font-medium text-terracotta">All six areas →</a>
+        </div>
+        <div class="grid-3">
+          <a href="/platform/workforce-design/" class="card-canvas p-5 block">
+                <span class="font-mono text-subtle" style="font-size:10px;text-transform:uppercase;">Product direction</span>
+                <h3 class="h3-card mt-1">Workforce design</h3>
+                <p class="text-sm text-muted mt-2">Who would be responsible for each kind of work.</p>
+              </a><a href="/platform/workflow-building/" class="card-canvas p-5 block">
+                <span class="font-mono text-subtle" style="font-size:10px;text-transform:uppercase;">Product direction</span>
+                <h3 class="h3-card mt-1">Workflow building</h3>
+                <p class="text-sm text-muted mt-2">Stages and the order a task would move.</p>
+              </a><a href="/platform/business-memory/" class="card-canvas p-5 block">
+                <span class="font-mono text-subtle" style="font-size:10px;text-transform:uppercase;">Product direction</span>
+                <h3 class="h3-card mt-1">Business memory</h3>
+                <p class="text-sm text-muted mt-2">Keeping prior decisions and source notes with the workflow.</p>
+              </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-architectural-grid" style="border-top:1px solid var(--surface-border);padding:4.5rem 0;">
+    <div class="container-narrow" style="text-align:center;">
+      <p class="eyebrow mb-3">Product concept · Not a live application</p>
+      <h2 class="h2-section" style="font-size:clamp(1.875rem,3.5vw,2.75rem);">Describe the workflow before imagining the software.</h2>
+      <p class="lead mt-4" style="max-width:40rem;margin-left:auto;margin-right:auto;">Tell us the task you have in mind, who would need to pause or reject it, and what a later reader would need to see.</p>
+      <div class="mt-6" style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem;">
+        <a href="/contact/" class="btn-primary">Discuss a workflow</a>
+        <a href="/walkthrough/" class="btn-secondary">See a sample walkthrough</a>
+      </div>
+    </div>
+  </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="padding-top:3.5rem;padding-bottom:3.5rem;">
+      <div class="footer-grid">
+        <div class="space-y-4">
+          <a href="/" class="brand-link">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect width="32" height="32" rx="8" fill="#16110D"/>
+  <circle cx="9" cy="16" r="2.75" fill="#FAF7F2"/>
+  <path d="M12 16H16.5" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="16.5" y="10.5" width="3.5" height="11" rx="1.75" fill="#A85124"/>
+  <path d="M20 16H23.25" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="25" cy="16" r="2" stroke="#FAF7F2" stroke-width="1.6"/>
+</svg>
+            <span class="font-serif" style="font-size:1.5rem;font-weight:500;color:#fff;">Operator</span>
+          </a>
+          <p class="text-sm" style="color:rgba(250,247,242,0.85);max-width:20rem;line-height:1.6;">
+            Supervised work. Human decisions. A record that can be read later.
+          </p>
+          <div style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.375rem 0.75rem;border-radius:9999px;background:var(--espresso-900);border:1px solid var(--espresso-700);font-size:0.75rem;color:rgba(250,247,242,0.9);" class="font-mono">
+            <span class="dot dot-terracotta" aria-hidden="true"></span>
+            <span>Operator is a product concept, not a live application.</span>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="font-mono text-xs mb-4" style="text-transform:uppercase;letter-spacing:0.08em;color:rgba(250,247,242,0.6);">Platform concept</h2>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/platform/" style="color:rgba(250,247,242,0.82);">Platform overview</a></li>
+            <li><a href="/platform/workforce-design/" style="color:rgba(250,247,242,0.82);">Workforce design</a></li><li><a href="/platform/workflow-building/" style="color:rgba(250,247,242,0.82);">Workflow building</a></li><li><a href="/platform/supervised-execution/" style="color:rgba(250,247,242,0.82);">Supervised execution</a></li><li><a href="/platform/business-memory/" style="color:rgba(250,247,242,0.82);">Business memory</a></li><li><a href="/platform/approvals-and-human-gates/" style="color:rgba(250,247,242,0.82);">Approvals and human gates</a></li><li><a href="/platform/measurement/" style="color:rgba(250,247,242,0.82);">Measurement</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-mono text-xs mb-4" style="text-transform:uppercase;letter-spacing:0.08em;color:rgba(250,247,242,0.6);">Exploration</h2>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/use-cases/" style="color:rgba(250,247,242,0.82);">Use cases</a></li>
+            <li><a href="/how-it-is-meant-to-work/" style="color:rgba(250,247,242,0.82);">How it is meant to work</a></li>
+            <li><a href="/walkthrough/" style="color:rgba(250,247,242,0.82);">Sample walkthrough</a></li>
+            <li><a href="/insights/" style="color:rgba(250,247,242,0.82);">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-mono text-xs mb-4" style="text-transform:uppercase;letter-spacing:0.08em;color:rgba(250,247,242,0.6);">Company &amp; notice</h2>
+          <ul class="space-y-2 text-sm mb-6">
+            <li><a href="/about/" style="color:rgba(250,247,242,0.82);">About</a></li>
+            <li><a href="/faqs/" style="color:rgba(250,247,242,0.82);">FAQs</a></li>
+            <li><a href="/contact/" style="color:rgba(250,247,242,0.82);">Contact</a></li>
+            <li><a href="/privacy-and-legal/" style="color:rgba(250,247,242,0.82);">Privacy and legal notice</a></li>
+          </ul>
+          <div class="text-xs space-y-2" style="color:rgba(250,247,242,0.65);border-top:1px solid rgba(60,50,41,0.65);padding-top:1rem;">
+            <p>Operator is a brand of Nxtfluencez LLC, a limited liability company registered in Delaware, United States.</p>
+            <p>8 The Green, STE A, Dover, DE 19901, United States</p>
+            <p style="color:rgba(250,247,242,0.52);">This is the company’s registered address, not a visitor office.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-between text-xs mt-8" style="padding-top:1.5rem;border-top:1px solid rgba(60,50,41,0.65);color:rgba(250,247,242,0.6);">
+        <p>Product concept documentation only. No feature is available, in beta, or shipping.</p>
+        <p class="font-mono">Nxtfluencez LLC · Delaware, US</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+      <path d="M8 12.5V3.5M4 7.5L8 3.5L12 7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>Top</span>
+  </button>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>

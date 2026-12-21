@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample workflow walkthrough — Operator (Product Concept)</title>
+  <meta name="description" content="Fictional internal approval walkthrough: one task, five stages, two human gates, and a described audit record. Illustrative scenario, not a live product." />
+  <meta property="og:title" content="Sample workflow walkthrough — Operator (Product Concept)" />
+  <meta property="og:description" content="Fictional internal approval walkthrough: one task, five stages, two human gates, and a described audit record. Illustrative scenario, not a live product." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Operator" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sample workflow walkthrough — Operator (Product Concept)" />
+  <meta name="twitter:description" content="Fictional internal approval walkthrough: one task, five stages, two human gates, and a described audit record. Illustrative scenario, not a live product." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <div class="global-notice">
+    <div class="container global-notice-inner">
+      <div style="display:flex;align-items:center;gap:0.625rem;">
+        <span class="dot dot-terracotta" aria-hidden="true"></span>
+        <span class="font-mono" style="text-transform:uppercase;letter-spacing:0.08em;font-size:11px;font-weight:500;color:#fff;">
+          PRODUCT CONCEPT — NOT A LIVE APPLICATION
+        </span>
+      </div>
+      <p style="color:rgba(250,247,242,0.75);">
+        Written product direction only. No feature is available, in beta, or shipping.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <div class="brand-group">
+        <a href="/" class="brand-link" aria-label="Operator home">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect width="32" height="32" rx="8" fill="#16110D"/>
+  <circle cx="9" cy="16" r="2.75" fill="#FAF7F2"/>
+  <path d="M12 16H16.5" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="16.5" y="10.5" width="3.5" height="11" rx="1.75" fill="#A85124"/>
+  <path d="M20 16H23.25" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="25" cy="16" r="2" stroke="#FAF7F2" stroke-width="1.6"/>
+</svg>
+          <span class="brand-wordmark">Operator</span>
+        </a>
+        <span class="concept-pill-sm">PRODUCT CONCEPT</span>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <div class="dropdown" data-dropdown>
+          <button
+            type="button"
+            data-dropdown-trigger
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="nav-link "
+          >
+            <span>Platform</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" data-dropdown-chevron aria-hidden="true">
+              <path d="M4.5 6.5L8 10L11.5 6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div data-dropdown-menu class="dropdown-menu hidden">
+            <div class="flex-between" style="padding:0.375rem 0.75rem;margin-bottom:0.25rem;border-bottom:1px solid var(--surface-border);">
+              <span class="font-mono text-subtle" style="font-size:10px;text-transform:uppercase;letter-spacing:0.06em;">Concept areas</span>
+              <span class="font-mono text-terracotta" style="font-size:10px;">Not live</span>
+            </div>
+            <a href="/platform/" class="dropdown-item ">
+              <div class="text-sm font-medium">Platform overview</div>
+              <div class="text-xs text-muted mt-1">Six areas of one supervised-work concept.</div>
+            </a>
+            <a href="/platform/workforce-design/" class="dropdown-item ">
+                <div class="text-sm font-medium">Workforce design</div>
+                <div class="text-xs text-muted mt-1">Who would be responsible for each kind of work.</div>
+              </a><a href="/platform/workflow-building/" class="dropdown-item ">
+                <div class="text-sm font-medium">Workflow building</div>
+                <div class="text-xs text-muted mt-1">Stages and the order a task would move.</div>
+              </a><a href="/platform/supervised-execution/" class="dropdown-item ">
+                <div class="text-sm font-medium">Supervised execution</div>
+                <div class="text-xs text-muted mt-1">Moving a task only as far as a person allows.</div>
+              </a><a href="/platform/business-memory/" class="dropdown-item ">
+                <div class="text-sm font-medium">Business memory</div>
+                <div class="text-xs text-muted mt-1">Keeping prior decisions and source notes with the workflow.</div>
+              </a><a href="/platform/approvals-and-human-gates/" class="dropdown-item ">
+                <div class="text-sm font-medium">Approvals and human gates</div>
+                <div class="text-xs text-muted mt-1">The points where a person approves, pauses or rejects.</div>
+              </a><a href="/platform/measurement/" class="dropdown-item ">
+                <div class="text-sm font-medium">Measurement</div>
+                <div class="text-xs text-muted mt-1">Describing how stage, actor and outcome would be counted.</div>
+              </a>
+          </div>
+        </div>
+
+        <a href="/use-cases/" class="nav-link " >Use cases</a>
+        <a href="/how-it-is-meant-to-work/" class="nav-link " >How it is meant to work</a>
+        <a href="/walkthrough/" class="nav-link is-active" aria-current="page">Walkthrough</a>
+        <a href="/insights/" class="nav-link " >Insights</a>
+        <a href="/about/" class="nav-link " >About</a>
+        <a href="/faqs/" class="nav-link " >FAQs</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:0.625rem;flex-shrink:0;">
+        <a href="/contact/" class="btn-primary btn-primary-sm">Discuss a workflow</a>
+        <button id="mobile-menu-toggle" type="button" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+          <svg id="menu-icon-open" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M3.5 6H16.5M3.5 10H16.5M3.5 14H16.5" stroke-linecap="round"/>
+          </svg>
+          <svg id="menu-icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" class="hidden" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-drawer hidden">
+      <div class="space-y-2">
+        <a href="/platform/" class="block p-4" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Platform overview</a>
+        <div style="padding-left:1rem;border-left:1px solid var(--surface-border);margin-left:0.75rem;">
+          <a href="/platform/workforce-design/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Workforce design</a><a href="/platform/workflow-building/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Workflow building</a><a href="/platform/supervised-execution/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Supervised execution</a><a href="/platform/business-memory/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Business memory</a><a href="/platform/approvals-and-human-gates/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Approvals and human gates</a><a href="/platform/measurement/" class="block" style="padding:0.375rem 0.75rem;font-size:0.875rem;color:var(--ink-muted);">Measurement</a>
+        </div>
+        <a href="/use-cases/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Use cases</a>
+        <a href="/how-it-is-meant-to-work/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">How it is meant to work</a>
+        <a href="/walkthrough/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Walkthrough</a>
+        <a href="/insights/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">Insights</a>
+        <a href="/about/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">About</a>
+        <a href="/faqs/" class="block" style="padding:0.5rem 0.75rem;font-size:0.875rem;font-weight:500;">FAQs</a>
+        <div style="padding-top:0.75rem;border-top:1px solid var(--surface-border);">
+          <a href="/contact/" class="btn-primary" style="width:100%;">Discuss a workflow</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" style="flex:1;">
+    
+  <div class="bg-terracotta-soft" style="border-left:0;border-right:0;">
+    <div class="container flex-between" style="padding-top:0.75rem;padding-bottom:0.75rem;">
+      <p class="font-mono text-xs text-terracotta font-medium" style="text-transform:uppercase;letter-spacing:0.06em;">
+        ILLUSTRATIVE SCENARIO — NOT A REAL CLIENT ENGAGEMENT OR REPORTED RESULT
+      </p>
+      <p class="text-xs text-muted">Fictional internal approval · Static conceptual illustration</p>
+    </div>
+  </div>
+
+  <section class="bg-architectural-grid section-hero">
+    <div class="container space-y-4">
+      <nav aria-label="Breadcrumb" class="mb-6">
+    <ol style="display:flex;flex-wrap:wrap;align-items:center;gap:0.375rem;font-size:0.75rem;" class="font-mono text-muted">
+      
+        <li style="display:inline-flex;align-items:center;gap:0.375rem;">
+          
+          <a href="/" class="hover-terracotta">Home</a>
+        </li>
+        <li style="display:inline-flex;align-items:center;gap:0.375rem;">
+          <span class="text-subtle" aria-hidden="true">/</span>
+          <span style="color:var(--ink);font-weight:500;" aria-current="page">Sample workflow walkthrough</span>
+        </li>
+    </ol>
+  </nav>
+      <h1 class="h1-page">Sample workflow walkthrough</h1>
+      <p class="lead" style="max-width:46rem;">
+        Fictional internal approval, not a deployment. The walkthrough follows one fictional task through a path Operator might describe. It is not a customer workflow, not a pilot, and not a result. Not a live product. No Operator application source was used, because none is in this website repository.
+      </p>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container space-y-8">
+      <div class="grid-2">
+        <div class="card-canvas p-6">
+          <p class="eyebrow mb-2">Challenge</p>
+          <p class="text-base" style="line-height:1.65;">
+            The fictional team approves a routine internal request in mail. A later reader cannot see who paused it, who rejected an earlier version, or whether a second person ever looked. They want the path written down before anyone talks about software.
+          </p>
+        </div>
+        <div class="card-canvas p-6">
+          <p class="eyebrow mb-2">Strategy</p>
+          <p class="text-base" style="line-height:1.65;">
+            Show one task moving from intake to a record, and show the two places a person can pause or reject it. Keep every business action on the far side of a human gate. End in an audit trail that stores the path. Do not execute the task.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card p-6">
+          <h2 class="h3-card mb-4">Starting assumptions</h2>
+          <ul class="space-y-2 text-sm text-muted">
+            <li><span class="font-mono text-xs text-subtle">01</span> &nbsp;The walkthrough has five stages.</li><li><span class="font-mono text-xs text-subtle">02</span> &nbsp;Two stages are human approval gates.</li><li><span class="font-mono text-xs text-subtle">03</span> &nbsp;The other stages move or record the task.</li><li><span class="font-mono text-xs text-subtle">04</span> &nbsp;A gate can approve, pause or reject.</li><li><span class="font-mono text-xs text-subtle">05</span> &nbsp;A timer cannot approve.</li><li><span class="font-mono text-xs text-subtle">06</span> &nbsp;Rejecting at the first gate does not open the second gate.</li><li><span class="font-mono text-xs text-subtle">07</span> &nbsp;No system outside the story is connected.</li><li><span class="font-mono text-xs text-subtle">08</span> &nbsp;The walkthrough does not claim an integration.</li>
+          </ul>
+        </div>
+        <div class="card p-6">
+          <h2 class="h3-card mb-4">Scope and deliverables</h2>
+          <ul class="space-y-2 text-sm text-muted">
+            <li>• Five stages in a single fictional path.</li>
+            <li>• Two human approval gates.</li>
+            <li>• Pause and reject at each gate.</li>
+            <li>• An audit trail described for the path.</li>
+            <li>• No claim of execution beyond the page.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Five-stage diagram -->
+  <section class="section bg-dark-grid" style="color:var(--canvas);border-bottom:1px solid var(--espresso-700);">
+    <div class="container space-y-8">
+      <div class="flex-between">
+        <div style="max-width:42rem;" class="space-y-2">
+          <p class="eyebrow" style="color:var(--terracotta-border);">Conceptual process diagram · Static illustration</p>
+          <h2 class="h2-section" style="color:#fff;">The five stages</h2>
+          <p class="text-sm" style="color:rgba(250,247,242,0.75);">
+            Two strongly highlighted human gates control whether the fictional task advances, holds, or stops with a rejected record.
+          </p>
+        </div>
+        <span class="font-mono text-xs" style="padding:0.35rem 0.75rem;border-radius:9999px;background:var(--espresso-900);border:1px solid var(--espresso-700);color:rgba(250,247,242,0.8);">
+          Not a working simulation
+        </span>
+      </div>
+
+      <div class="grid-5">
+        <div class="p-5" style="border-radius:0.75rem;background:var(--espresso-900);border:1px solid var(--espresso-700);display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="flex-between mb-3"><span class="font-mono text-xs" style="color:var(--steel);">STAGE 1</span><span class="font-mono" style="font-size:10px;color:var(--steel);">Not a gate</span></div>
+            <h3 class="h3-card" style="color:#fff;">Submit</h3>
+            <p class="text-xs mt-2" style="color:rgba(250,247,242,0.75);line-height:1.55;">The fictional request enters the proposed workflow.</p>
+          </div>
+          <p class="font-mono mt-4" style="font-size:10px;color:rgba(250,247,242,0.55);padding-top:0.75rem;border-top:1px solid rgba(60,50,41,0.6);">This is not an approval gate.</p>
+        </div>
+
+        <div class="p-5" style="border-radius:0.75rem;background:var(--espresso-900);border:1px solid var(--espresso-700);display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="flex-between mb-3"><span class="font-mono text-xs" style="color:var(--steel);">STAGE 2</span><span class="font-mono" style="font-size:10px;color:var(--steel);">Not a gate</span></div>
+            <h3 class="h3-card" style="color:#fff;">Prepare</h3>
+            <p class="text-xs mt-2" style="color:rgba(250,247,242,0.75);line-height:1.55;">Context is assembled for the first reviewer.</p>
+          </div>
+          <p class="font-mono mt-4" style="font-size:10px;color:rgba(250,247,242,0.55);padding-top:0.75rem;border-top:1px solid rgba(60,50,41,0.6);">This is not an approval gate.</p>
+        </div>
+
+        <div class="p-5" style="border-radius:0.75rem;background:var(--espresso-800);border:2px solid var(--terracotta);display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="flex-between mb-3"><span class="font-mono text-xs" style="color:var(--terracotta-border);">STAGE 3 · GATE 1</span><span class="font-mono" style="font-size:10px;padding:0.125rem 0.5rem;border-radius:9999px;background:var(--terracotta);color:#fff;">Human gate</span></div>
+            <h3 class="h3-card" style="color:#fff;">First human gate</h3>
+            <p class="text-xs mt-2" style="color:rgba(250,247,242,0.85);line-height:1.55;">A named person would approve, pause or reject.</p>
+          </div>
+          <div class="font-mono mt-4 space-y-2" style="font-size:11px;padding-top:0.75rem;border-top:1px solid var(--espresso-700);">
+            <div style="color:var(--approval);">Approve → proceed to Gate 2</div>
+            <div style="color:var(--pause);">Pause → hold at this gate</div>
+            <div style="color:var(--rejection);">Reject → skip Gate 2 → Record (rejected)</div>
+          </div>
+        </div>
+
+        <div class="p-5" style="border-radius:0.75rem;background:var(--espresso-800);border:2px solid rgba(168,81,36,0.7);display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="flex-between mb-3"><span class="font-mono text-xs" style="color:var(--terracotta-border);">STAGE 4 · GATE 2</span><span class="font-mono" style="font-size:10px;color:var(--terracotta-border);">Conditional</span></div>
+            <h3 class="h3-card" style="color:#fff;">Second human gate</h3>
+            <p class="text-xs mt-2" style="color:rgba(250,247,242,0.85);line-height:1.55;">A second named person would approve, pause or reject. Reached only if the first gate approves.</p>
+          </div>
+          <div class="font-mono mt-4 space-y-2" style="font-size:11px;padding-top:0.75rem;border-top:1px solid var(--espresso-700);">
+            <div style="color:var(--approval);">Approve → Record (approved)</div>
+            <div style="color:var(--pause);">Pause → hold at this gate</div>
+            <div style="color:var(--rejection);">Reject → Record (rejected)</div>
+          </div>
+        </div>
+
+        <div class="p-5" style="border-radius:0.75rem;background:var(--espresso-900);border:1px solid rgba(46,140,131,0.5);display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="flex-between mb-3"><span class="font-mono text-xs" style="color:var(--teal);">STAGE 5</span><span class="font-mono" style="font-size:10px;color:var(--steel);">Not a gate</span></div>
+            <h3 class="h3-card" style="color:#fff;">Record</h3>
+            <p class="text-xs mt-2" style="color:rgba(250,247,242,0.75);line-height:1.55;">The proposed record would show the stage, person and outcome.</p>
+          </div>
+          <p class="font-mono mt-4" style="font-size:10px;color:rgba(250,247,242,0.55);padding-top:0.75rem;border-top:1px solid rgba(60,50,41,0.6);">This is not an approval gate.</p>
+        </div>
+      </div>
+
+      <div class="p-6" style="border-radius:0.75rem;background:var(--espresso-900);border:1px solid var(--espresso-700);">
+        <p class="font-mono text-xs mb-4" style="text-transform:uppercase;color:rgba(250,247,242,0.7);">Conditional branch from First human gate</p>
+        <div class="grid-2">
+          <div class="p-4" style="border-radius:0.5rem;background:var(--espresso-950);border:1px solid rgba(61,149,120,0.4);">
+            <span class="font-mono text-xs" style="color:var(--approval);text-transform:uppercase;">Branch A · Gate 1 Approves</span>
+            <p class="text-sm mt-1" style="color:rgba(250,247,242,0.85);">Second human gate opens → only approval at both gates lets Record store an approved status.</p>
+          </div>
+          <div class="p-4" style="border-radius:0.5rem;background:var(--espresso-950);border:1px solid rgba(199,107,103,0.4);">
+            <span class="font-mono text-xs" style="color:var(--rejection);text-transform:uppercase;">Branch B · Gate 1 Rejects</span>
+            <p class="text-sm mt-1" style="color:rgba(250,247,242,0.85);">Second human gate does NOT open → business action stops → task goes directly to Record with a rejected status.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-dark" style="overflow:hidden;">
+    <div style="padding:0.875rem 1.25rem;border-bottom:1px solid rgba(60,50,41,0.7);" class="flex-between">
+      <div style="display:flex;align-items:center;gap:0.5rem;">
+        <span class="dot dot-teal"></span>
+        <span class="font-mono text-xs" style="text-transform:uppercase;letter-spacing:0.06em;color:#fff;">Conceptual final audit record (illustrative only)</span>
+      </div>
+      <span class="font-mono" style="font-size:10px;color:rgba(250,247,242,0.65);">
+        Illustrative structure — not stored in a database
+      </span>
+    </div>
+    <div>
+      <div style="padding:1rem 1.25rem;border-top:1px solid rgba(60,50,41,0.5);" class="grid-4">
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Stage</span>
+              <span class="text-sm font-medium" style="color:#fff;">1. Submit & 2. Prepare</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Actor</span>
+              <span class="text-sm" style="color:rgba(250,247,242,0.85);">Fictional requester</span>
+            </div>
+            <div>
+              <span class="font-mono block mb-1" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Outcome</span>
+              <span class="status-pill status-recorded">Recorded</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Decision note</span>
+              <span class="text-xs" style="color:rgba(250,247,242,0.8);line-height:1.5;">Request entered and context assembled. Neither stage is an approval gate.</span>
+            </div>
+          </div><div style="padding:1rem 1.25rem;border-top:1px solid rgba(60,50,41,0.5);" class="grid-4">
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Stage</span>
+              <span class="text-sm font-medium" style="color:#fff;">3. First human gate</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Actor</span>
+              <span class="text-sm" style="color:rgba(250,247,242,0.85);">First named reviewer</span>
+            </div>
+            <div>
+              <span class="font-mono block mb-1" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Outcome</span>
+              <span class="status-pill status-approved">Approved</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Decision note</span>
+              <span class="text-xs" style="color:rgba(250,247,242,0.8);line-height:1.5;">First reviewer approved; second human gate opened.</span>
+            </div>
+          </div><div style="padding:1rem 1.25rem;border-top:1px solid rgba(60,50,41,0.5);" class="grid-4">
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Stage</span>
+              <span class="text-sm font-medium" style="color:#fff;">4. Second human gate</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Actor</span>
+              <span class="text-sm" style="color:rgba(250,247,242,0.85);">Second named reviewer</span>
+            </div>
+            <div>
+              <span class="font-mono block mb-1" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Outcome</span>
+              <span class="status-pill status-paused">Paused</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Decision note</span>
+              <span class="text-xs" style="color:rgba(250,247,242,0.8);line-height:1.5;">Held at second gate until clarification; silence did not advance.</span>
+            </div>
+          </div><div style="padding:1rem 1.25rem;border-top:1px solid rgba(60,50,41,0.5);" class="grid-4">
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Stage</span>
+              <span class="text-sm font-medium" style="color:#fff;">5. Record</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Actor</span>
+              <span class="text-sm" style="color:rgba(250,247,242,0.85);">Described audit trail</span>
+            </div>
+            <div>
+              <span class="font-mono block mb-1" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Outcome</span>
+              <span class="status-pill status-recorded">Recorded</span>
+            </div>
+            <div>
+              <span class="font-mono block" style="font-size:10px;text-transform:uppercase;color:rgba(250,247,242,0.55);">Decision note</span>
+              <span class="text-xs" style="color:rgba(250,247,242,0.8);line-height:1.5;">Final outcome preserved with stage, person, and decision note.</span>
+            </div>
+          </div>
+    </div>
+  </div>
+    </div>
+  </section>
+
+  <!-- Sample figures & Arithmetic -->
+  <section class="section bg-surface">
+    <div class="container space-y-10">
+      <div class="grid-2">
+        <div class="card-canvas p-6">
+          <h2 class="h3-card mb-3">Timeline</h2>
+          <p class="text-sm text-muted" style="line-height:1.65;">
+            The walkthrough is one pass through the five stages, read in order. It is not an implementation calendar. There is nothing to ship, so there is no week in which the path would go live.
+          </p>
+        </div>
+        <div class="card-canvas p-6">
+          <h2 class="h3-card mb-3">What would be measured</h2>
+          <ul class="space-y-2 text-sm text-muted">
+            <li>• Whether a reader can name the stage the task is in.</li>
+            <li>• Whether a reader can see who may act at each gate.</li>
+            <li>• Whether pause and reject are different from approval.</li>
+            <li>• Whether the audit trail is described without a success rate.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <h2 class="h2-section">Sample figures</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Sample figure</th><th>Value</th><th>What it means</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                    <td class="font-medium">Stages in the walkthrough</td>
+                    <td class="font-mono text-terracotta" style="white-space:nowrap;">5</td>
+                    <td class="text-muted">Submit, Prepare, first human gate, second human gate, Record.</td>
+                  </tr><tr>
+                    <td class="font-medium">Human approval gates</td>
+                    <td class="font-mono text-terracotta" style="white-space:nowrap;">2</td>
+                    <td class="text-muted">The only stages where a person approves, pauses or rejects.</td>
+                  </tr><tr>
+                    <td class="font-medium">Stages that are not gates</td>
+                    <td class="font-mono text-terracotta" style="white-space:nowrap;">3</td>
+                    <td class="text-muted">Submit, Prepare and Record.</td>
+                  </tr><tr>
+                    <td class="font-medium">Places a person can pause or reject</td>
+                    <td class="font-mono text-terracotta" style="white-space:nowrap;">2</td>
+                    <td class="text-muted">Both human gates.</td>
+                  </tr><tr>
+                    <td class="font-medium">Audit trail</td>
+                    <td class="font-mono text-terracotta" style="white-space:nowrap;">Described</td>
+                    <td class="text-muted">The Record stage would store the path. This page does not store a real trail.</td>
+                  </tr><tr>
+                    <td class="font-medium">Success rate</td>
+                    <td class="font-mono text-terracotta" style="white-space:nowrap;">Not stated</td>
+                    <td class="text-muted">The walkthrough does not claim one.</td>
+                  </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card-canvas p-8 space-y-4">
+        <h2 class="h2-section">How the sample numbers are calculated</h2>
+        <p class="text-base text-muted" style="line-height:1.65;">
+          The sample workflow walkthrough has five stages. Two of those stages are human approval gates. 5 − 2 = 3 stages that move or record the task and do not themselves approve it. The three are Submit, Prepare and Record. The two gates are the places a person can pause or reject.
+        </p>
+        <p class="text-base text-muted" style="line-height:1.65;">
+          If the first gate rejects, the task goes to Record with a rejected status and the second gate does not open. If the first gate approves, the second gate opens and can approve, pause or reject.
+        </p>
+        <p class="text-base text-muted" style="line-height:1.65;">
+          Only approval at both gates would let Record store an approved status. Two gates on a five-stage path is a description of the shape. It is not a completion rate and not a success rate. Nothing in the arithmetic ran in software.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card p-6">
+          <h2 class="h3-card mb-4">Limitations</h2>
+          <ul class="space-y-2 text-sm text-muted" style="line-height:1.6;">
+            <li>• The task is fictional.</li>
+            <li>• This is a sample workflow walkthrough, not a deployment.</li>
+            <li>• Not a live product. No feature in the walkthrough is available, in beta or shipping.</li>
+            <li>• The walkthrough does not claim a success rate, an integration, autonomous execution, a certification or uptime.</li>
+            <li>• Pause and reject are described. They cannot be clicked, because the product is not available to log into.</li>
+            <li>• The audit trail is an explanation of what a record would contain. This website did not write a trail to a database.</li>
+          </ul>
+        </div>
+        <div class="card p-6">
+          <h2 class="h3-card mb-4">Lessons this example is meant to show</h2>
+          <ol class="space-y-3 text-sm text-muted" style="line-height:1.6;">
+            <li><strong style="color:var(--ink);">1. Separate preparation from the action.</strong> Prepare can assemble context. It should not be the approval.</li>
+            <li><strong style="color:var(--ink);">2. Put pause and reject on the gate in plain language,</strong> or reviewers will invent a side channel in mail.</li>
+            <li><strong style="color:var(--ink);">3. Store the rejection as carefully as the approval.</strong> A path that only remembers yes is not an audit trail.</li>
+          </ol>
+        </div>
+        <div class="panel-dark p-6">
+          <h2 class="h3-card mb-4" style="color:#fff;">Evidence required to publish this as a real case study</h2>
+          <ul class="space-y-2 text-sm" style="color:rgba(250,247,242,0.82);line-height:1.6;">
+            <li>• Application source for an Operator product.</li>
+            <li>• A design record reviewed by the people who would approve the real request.</li>
+            <li>• An audit-trail export from a system that had actually stored one.</li>
+            <li>• Permission from a real company if a later walkthrough were about its workflow.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-architectural-grid" style="border-top:1px solid var(--surface-border);padding:4.5rem 0;">
+    <div class="container-narrow" style="text-align:center;">
+      <p class="eyebrow mb-3">Product concept · Not a live application</p>
+      <h2 class="h2-section" style="font-size:clamp(1.875rem,3.5vw,2.75rem);">Describe the workflow before imagining the software.</h2>
+      <p class="lead mt-4" style="max-width:40rem;margin-left:auto;margin-right:auto;">Tell us the task you have in mind, who would need to pause or reject it, and what a later reader would need to see.</p>
+      <div class="mt-6" style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem;">
+        <a href="/contact/" class="btn-primary">Discuss a workflow</a>
+        <a href="/walkthrough/" class="btn-secondary">See a sample walkthrough</a>
+      </div>
+    </div>
+  </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="padding-top:3.5rem;padding-bottom:3.5rem;">
+      <div class="footer-grid">
+        <div class="space-y-4">
+          <a href="/" class="brand-link">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect width="32" height="32" rx="8" fill="#16110D"/>
+  <circle cx="9" cy="16" r="2.75" fill="#FAF7F2"/>
+  <path d="M12 16H16.5" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="16.5" y="10.5" width="3.5" height="11" rx="1.75" fill="#A85124"/>
+  <path d="M20 16H23.25" stroke="#8C9BA8" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="25" cy="16" r="2" stroke="#FAF7F2" stroke-width="1.6"/>
+</svg>
+            <span class="font-serif" style="font-size:1.5rem;font-weight:500;color:#fff;">Operator</span>
+          </a>
+          <p class="text-sm" style="color:rgba(250,247,242,0.85);max-width:20rem;line-height:1.6;">
+            Supervised work. Human decisions. A record that can be read later.
+          </p>
+          <div style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.375rem 0.75rem;border-radius:9999px;background:var(--espresso-900);border:1px solid var(--espresso-700);font-size:0.75rem;color:rgba(250,247,242,0.9);" class="font-mono">
+            <span class="dot dot-terracotta" aria-hidden="true"></span>
+            <span>Operator is a product concept, not a live application.</span>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="font-mono text-xs mb-4" style="text-transform:uppercase;letter-spacing:0.08em;color:rgba(250,247,242,0.6);">Platform concept</h2>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/platform/" style="color:rgba(250,247,242,0.82);">Platform overview</a></li>
+            <li><a href="/platform/workforce-design/" style="color:rgba(250,247,242,0.82);">Workforce design</a></li><li><a href="/platform/workflow-building/" style="color:rgba(250,247,242,0.82);">Workflow building</a></li><li><a href="/platform/supervised-execution/" style="color:rgba(250,247,242,0.82);">Supervised execution</a></li><li><a href="/platform/business-memory/" style="color:rgba(250,247,242,0.82);">Business memory</a></li><li><a href="/platform/approvals-and-human-gates/" style="color:rgba(250,247,242,0.82);">Approvals and human gates</a></li><li><a href="/platform/measurement/" style="color:rgba(250,247,242,0.82);">Measurement</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-mono text-xs mb-4" style="text-transform:uppercase;letter-spacing:0.08em;color:rgba(250,247,242,0.6);">Exploration</h2>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/use-cases/" style="color:rgba(250,247,242,0.82);">Use cases</a></li>
+            <li><a href="/how-it-is-meant-to-work/" style="color:rgba(250,247,242,0.82);">How it is meant to work</a></li>
+            <li><a href="/walkthrough/" style="color:rgba(250,247,242,0.82);">Sample walkthrough</a></li>
+            <li><a href="/insights/" style="color:rgba(250,247,242,0.82);">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-mono text-xs mb-4" style="text-transform:uppercase;letter-spacing:0.08em;color:rgba(250,247,242,0.6);">Company &amp; notice</h2>
+          <ul class="space-y-2 text-sm mb-6">
+            <li><a href="/about/" style="color:rgba(250,247,242,0.82);">About</a></li>
+            <li><a href="/faqs/" style="color:rgba(250,247,242,0.82);">FAQs</a></li>
+            <li><a href="/contact/" style="color:rgba(250,247,242,0.82);">Contact</a></li>
+            <li><a href="/privacy-and-legal/" style="color:rgba(250,247,242,0.82);">Privacy and legal notice</a></li>
+          </ul>
+          <div class="text-xs space-y-2" style="color:rgba(250,247,242,0.65);border-top:1px solid rgba(60,50,41,0.65);padding-top:1rem;">
+            <p>Operator is a brand of Nxtfluencez LLC, a limited liability company registered in Delaware, United States.</p>
+            <p>8 The Green, STE A, Dover, DE 19901, United States</p>
+            <p style="color:rgba(250,247,242,0.52);">This is the company’s registered address, not a visitor office.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-between text-xs mt-8" style="padding-top:1.5rem;border-top:1px solid rgba(60,50,41,0.65);color:rgba(250,247,242,0.6);">
+        <p>Product concept documentation only. No feature is available, in beta, or shipping.</p>
+        <p class="font-mono">Nxtfluencez LLC · Delaware, US</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+      <path d="M8 12.5V3.5M4 7.5L8 3.5L12 7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>Top</span>
+  </button>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
